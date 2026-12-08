@@ -1,0 +1,5 @@
+obj/Debug/*
+wwwroot/lib/*
+bin/Debug/*
+Views/*
+obj/*
